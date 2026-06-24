@@ -355,7 +355,8 @@
 
   background-size: 22px 22px;
 
-  opacity: 0.55;
+  /* Giảm độ sáng */
+  opacity: 0.22;
 
   mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0.9) 70%, transparent 100%);
 
@@ -388,4 +389,76 @@
   to {
     transform: translate(-22px, -22px);
   }
+}
+
+/* ============ */
+/* =====================================================
+   DRACULA LIQUID GLASS • MONACO SASH
+===================================================== */
+
+/* Base */
+.monaco-workbench .monaco-sash {
+  opacity: 1 !important;
+  transition: all 0.25s ease;
+}
+
+/* Vertical */
+.monaco-workbench .monaco-sash.vertical {
+  width: 2px !important;
+
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(139, 233, 253, 0.15) 20%,
+    rgba(189, 147, 249, 0.28) 50%,
+    rgba(139, 233, 253, 0.15) 80%,
+    transparent 100%
+  );
+
+  box-shadow:
+    0 0 8px rgba(139, 233, 253, 0.08),
+    0 0 20px rgba(189, 147, 249, 0.05);
+}
+
+/* Horizontal */
+.monaco-workbench .monaco-sash.horizontal {
+  height: 2px !important;
+
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(139, 233, 253, 0.15) 20%,
+    rgba(189, 147, 249, 0.28) 50%,
+    rgba(139, 233, 253, 0.15) 80%,
+    transparent 100%
+  );
+
+  box-shadow:
+    0 0 8px rgba(139, 233, 253, 0.08),
+    0 0 20px rgba(189, 147, 249, 0.05);
+}
+
+/* Hover */
+.monaco-workbench .monaco-sash:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(80, 250, 123, 0.15),
+    rgba(139, 233, 253, 0.75),
+    rgba(189, 147, 249, 0.85),
+    rgba(255, 184, 108, 0.25)
+  );
+
+  box-shadow:
+    0 0 10px rgba(139, 233, 253, 0.35),
+    0 0 25px rgba(189, 147, 249, 0.25),
+    0 0 40px rgba(139, 233, 253, 0.12);
+}
+
+/* Dragging */
+.monaco-workbench .monaco-sash.active {
+  background: linear-gradient(90deg, #50fa7b, #8be9fd, #bd93f9);
+
+  box-shadow:
+    0 0 15px rgba(139, 233, 253, 0.5),
+    0 0 30px rgba(189, 147, 249, 0.35);
 }
